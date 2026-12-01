@@ -1,0 +1,20 @@
+{
+  "name": "textblob",
+  "package": "textblob",
+  "version": "1.0.0",
+  "title": "مكتبة textblob — معالجة النصوص للغة APL",
+  "description": "معالجة النصوص. كلمات عربية للغة APL تلف حزمة textblob.",
+  "entry": "textblob_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textblob"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textblob"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textblob"
+}
